@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The AI workspace that works for you. | Notion</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        body {
+            background: #ffffff;
+        }
+
+        header {
+            width: 100%;
+            height: 75px;
+            background-color: #fff;
+            border-bottom: 1px solid #f4f4f4;
+            padding: 0 25px;
+            position: sticky;
+            top: 0;
+            z-index: 1;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        /* Logo */
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .notion-logo {
+            width: 33px;
+            height: 33px;
+        }
+
+        /* Navbar links */
+        .links {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            padding-left: 15px;
+
+        }
+
+        .links a {
+            text-decoration: none;
+            color: #000000;
+            font-size: 15.5px;
+            font-weight: 500;
+            padding: 6px 15px;
+            border-radius: 5px;
+            transition: 0.2s;
+        }
+
+        .links a:hover {
+            background-color: #f0f0f0;
+        }
+
+        /* Right side buttons */
+        .try {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .try a {
+            text-decoration: none;
+            font-size: 15.5px;
+            font-weight: 550;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.2s;
+        }
+
+        .login-btn {
+            color: #333;
+            background-color: #ffffff;
+            border: 1px solid #ffffff;
+            /* height: 20px; */
+        }
+
+        .login-btn:hover {
+            background-color: #e8e8e8;
+        }
+
+        .try-notion-btn {
+            color: #fff;
+            background-color: #2e82f9;
+        }
+
+        .try-notion-btn:hover {
+            background-color: #1059be;
+        }
+
+        /* Hero section */
+        .hero-section {
+            width: 100%;
+            background-color: #fff;
+            overflow: hidden;
+        }
+
+        .hero {
+            /* display: flex; */
+            /* align-items: center; */
+            /* justify-content: center; */
+            gap: 32px;
+            padding: 80px 40px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        /* Videos */
+        .video1,
+        .video2 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .video2{
+            box-shadow: 1px 1px 25px rgba(125, 125, 125, 0.511);
+            border-radius: 15px;
+        }
+
+        .video1 video {
+            width: 100%;
+            max-width: 880px;
+            border-radius: 16px;
+            object-fit: cover;
+            
+        }
+        .video2 video{
+            width: 100%;
+            max-width: 1200px;
+            border-radius: 16px;
+            object-fit: cover;
+            
+
+        }
+
+        /* Center text block */
+        .hero-text {
+            flex: 1.2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 20px;
+        }
+
+        .heading h1 {
+            font-size: 48px;
+            font-weight: 700;
+            line-height: 1.15;
+            color: #1a1a1a;
+            letter-spacing: -1px;
+        }
+
+        .hero-para p {
+            font-size: 19px;
+            font-weight: 400;
+            color: #000000;
+            line-height: 1.65;
+            width: 650px;
+        }
+    
+
+        /* Buttons */
+        .button
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+            gap: 15px;
+        }
+        
+        .request-demo-btn a {
+            display: inline-block;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 15px 23px;
+            border-radius: 10px;
+            transition: 0.2s;
+        }
+
+        .try-notion-btn a{
+            display: inline-block;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            padding: 15px 23px;
+            border-radius: 10px;
+            transition: 0.2s;            
+        }
+        .try-notion-btn a {
+            color: #fff;
+            background-color: #2e82f9;
+            
+        }
+
+        .try-notion-btn a:hover {
+            background-color: rgb(24, 79, 155);
+            color: #fff;
+            
+        }
+
+        .request-demo-btn a {
+            background-color: #E6F3FE;
+            color: #005BAB;
+            
+        }
+
+        .request-demo-btn a:hover {
+            background-color: #eaf2f8;
+            color: #005BAB;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="notion.html"><img src="Notion-logo.png" alt="Notion logo" class="notion-logo" ></a>
+            </div>
+            <div class="links">
+                <a href="#">Product</a>
+                <a href="#">AI</a>
+                <a href="#">Solutions</a>
+                <a href="#">Resources</a>
+                <a href="enterprise.html">Enterprise</a>
+                <a href="#">Pricing</a>
+                <a href="#">Request a demo</a>
+            </div>
+            <div class="try">
+                <a href="login.html" class="login-btn">Log in</a>
+                <a href="#" class="try-notion-btn">Get Notion Free</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <div class="hero-section">
+        <section class="hero">
+            <div class="video1"><video src="homepage-hero-animation.mp4"></video></div>
+            <div class="hero-text">
+                <div class="heading"><h1>One workspace. <br> Zero busywork.</h1></div>
+                <div class="hero-para">
+                    <p>
+                        Notion is where your teams and AI agents capture knowledge, find <br> answers, and automate projects. Now a team of 7 feels like 70.
+                    </p>
+                </div>
+            <div class="button">
+                <div class="try-notion-btn">
+                    <a href="#" class="try-notion-btn">Get Notion Free</a>
+                </div>
+                <div class="request-demo-btn">
+                    <a href="request-demo-btn">Request a demo</a>
+                </div>
+            </div>
+                
+            </div>
+            <div class="video2"><video src="Desktop_HomepageHero_compressed.mp4"></video></div>
+        </section>
+    </div>
+</body>
+</html>
